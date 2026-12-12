@@ -55,7 +55,7 @@
 [submodule "OmnipodKit"]
 	path = OmnipodKit
 	url = https://github.com/jujasen/OmnipodKit.git
-	branch = new-pod-guide
+	branch = pod-guide-visual-3.14.13
 [submodule "MedtrumKit"]
 	path = MedtrumKit
 	url = https://github.com/jbr7rr/MedtrumKit
